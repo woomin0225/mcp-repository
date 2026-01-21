@@ -3,7 +3,7 @@ import requests
 from collections import OrderedDict
 
 mcp = FastMCP("riot-mcp-http")
-api_key = "RGAPI-efd7c8af-9239-4fe6-8fa8-8a8b69728d9f"
+api_key = ""
 requesturl_items = "https://ddragon.leagueoflegends.com/cdn/16.1.1/data/ko_KR/item.json"
 requesturl_champions = "https://ddragon.leagueoflegends.com/cdn/16.1.1/data/ko_KR/champion.json"
 requesturl_summoners = "https://ddragon.leagueoflegends.com/cdn/16.1.1/data/ko_KR/summoner.json"
